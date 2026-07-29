@@ -1,4 +1,4 @@
-<h1>Hi, I'm Moshoeshoe! <br/><a href="www.linkedin.com/in/mokhachane-moshoeshoe-782b13231">Aspiring Data Scientist | Software Development Graduate | Skilled in C#, Python, and Data Analysis</a>, <a  <a </a></h1>
+<h1>Hi, I'm Moshoeshoe! <br/><a href="www.linkedin.com/in/mokhachane-moshoeshoe-782b13231"> Bsc Data Science Graduate | Software Development Graduate | Skilled in C#, Python, and Data Analysis</a>, <a  <a </a></h1>
 
 <h2>👨‍💻 Software Development & Data Science Practice Projects:</h2>
 
