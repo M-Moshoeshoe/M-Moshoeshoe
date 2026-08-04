@@ -8,7 +8,7 @@ My background is a BSc in Data Science and a Diploma in Software Development, so
 
 ---
 
-### 🚀 What I've shipped
+### What I've shipped
 
 **[Mosebetsi](https://apps.apple.com/za/app/id6769151681)** — a task marketplace live on the iOS App Store  
 Connects people who need tasks done with local service providers across South Africa. I designed and built it end to end: React Native app, web platform, Firebase backend, payments, and five role-based dashboards.  
