@@ -1,6 +1,6 @@
 # Hi, I'm Mokhachane 👋
 
-**Full-Stack & Product Engineer** who ships software that gets used — production web, mobile, and AI-powered products, not prototypes.
+**Full-Stack & Product Engineer** who ships software that gets used on production web, mobile, and AI-powered products, not prototypes.
 
 My background is a BSc in Data Science and a Diploma in Software Development, so I build full-stack products *and* understand the data and AI moving through them.
 
