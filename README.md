@@ -38,5 +38,3 @@ Open to full-stack, product, and platform engineering roles — remote or hybrid
 - [Customer Churn Prediction](https://github.com/M-Moshoeshoe/Customer-Churn-Prediction-) — classification model in Python
 - [Twitter Bot Detection](https://github.com/M-Moshoeshoe/Bot-Detection) — ML model to flag bot accounts
 - [Eduvos Graduate Analysis](https://github.com/M-Moshoeshoe/EduvosDashboard) — interactive R Shiny dashboard
-
-<img src="https://github-readme-stats.vercel.app/api?username=M-Moshoeshoe&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats" width="450"/>
