@@ -25,9 +25,9 @@ I plan the architecture before I write code. I use AI coding tools, and I review
 - [Stopping an AI assistant from lying](https://mokhachane.dev/writing/stopping-an-ai-assistant-from-lying)
 - [Five things shipping a mobile app taught me](https://mokhachane.dev/writing/five-things-shipping-a-mobile-app-taught-me)
 
-## Data science
+## Education
 
-BSc in Information Technology (Data Science), Eduvos. My coursework repos include a churn model and an R Shiny dashboard of graduate employment.
+BSc in Data Science, Eduvos (2025), and a Diploma in Software Development, Central University of Technology. My coursework repos include a churn model and an R Shiny dashboard of graduate employment.
 
 [mokhachane.dev](https://mokhachane.dev) · [LinkedIn](https://www.linkedin.com/in/mokhachane-moshoeshoe-782b13231)
 
