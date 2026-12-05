@@ -27,7 +27,7 @@ I plan the architecture before I write code. I use AI coding tools, and I review
 
 ## Education
 
-BSc in Data Science, Eduvos (2025), and a Diploma in Software Development, Central University of Technology. My coursework repos include a churn model and an R Shiny dashboard of graduate employment.
+BSc in Information Technology (Data Science), Eduvos (2025), and a Diploma in Software Development, Central University of Technology. My coursework repos include a churn model and an R Shiny dashboard of graduate employment.
 
 [mokhachane.dev](https://mokhachane.dev) · [LinkedIn](https://www.linkedin.com/in/mokhachane-moshoeshoe-782b13231)
 
