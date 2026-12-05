@@ -3,7 +3,7 @@
 I am a software engineer in Johannesburg. I build web, mobile and AI products.
 When AI is in them, the model suggests and the code decides.
 
-**Tools:** TypeScript, React, React Native, Node.js, Firebase, Python, R, the Claude API
+**Tools:** TypeScript, React, React Native, Node.js, Firebase, Python, R, Claude API
 
 ## Public work
 
